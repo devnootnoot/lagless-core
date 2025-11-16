@@ -1,0 +1,11 @@
+rootProject.name = "LaglessCore"
+include("core-common")
+include("core-minecraft")
+include("core-discord")
+include("core-spigot")
+include("core-velocity")
+include("api-minigames")
+include("api-cosmetics")
+include("api-userdata")
+include("database-redisson")
+include("database-mongodb")
