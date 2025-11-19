@@ -32,3 +32,23 @@ publishing {
     }
 }
 
+
+
+
+tasks.register("buildSpigot") {
+    group = "build"
+    description = "Builds the spigot plugin with all dependencies"
+    outputs.upToDateWhen { false }
+
+    dependsOn(":core-spigot:shadowJar")
+}
+
+
+tasks.register("buildVelocity") {
+    group = "build"
+    description = "Builds the velocity plugin with all dependencies"
+    outputs.upToDateWhen { false }
+
+    dependsOn(":core-velocity:shadowJar")
+}
+

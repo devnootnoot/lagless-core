@@ -1,5 +1,6 @@
 plugins {
     id("java")
+    id("io.papermc.paperweight.userdev") version "2.0.0-beta.17"
 }
 
 group = "me.nootnoot"
@@ -10,8 +11,8 @@ repositories {
 }
 
 dependencies {
-    testImplementation(platform("org.junit:junit-bom:5.10.0"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
+    paperweight.paperDevBundle("1.20.1-R0.1-SNAPSHOT")
+
 }
 
 tasks.test {

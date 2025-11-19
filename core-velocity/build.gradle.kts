@@ -14,11 +14,17 @@ repositories {
 }
 
 dependencies {
-    compileOnly(project(":core-common"))
-    compileOnly(project(":core-minecraft"))
+    implementation(project(":core-common"))
+    implementation(project(":core-minecraft"))
+    implementation(project(":api-userdata"))
+    implementation(project(":api-minigames"))
+    implementation(project(":api-cosmetics"))
+    implementation(project(":database-mongodb"))
+    implementation(project(":database-redisson"))
     compileOnly("org.projectlombok:lombok:1.18.32")
     annotationProcessor("org.projectlombok:lombok:1.18.32")
     compileOnly("com.velocitypowered:velocity-api:3.4.0-SNAPSHOT")
+    annotationProcessor("com.velocitypowered:velocity-api:3.4.0-SNAPSHOT")
 }
 
 java {
@@ -41,3 +47,6 @@ tasks.withType<Javadoc> {
     options.encoding = "UTF-8"
 }
 
+tasks.withType<Jar>().configureEach {
+    destinationDirectory.set(rootProject.layout.projectDirectory.dir("out"))
+}

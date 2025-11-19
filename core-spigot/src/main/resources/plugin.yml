@@ -1,0 +1,8 @@
+name: LaglessCore
+version: '1.0.0'
+main: me.nootnoot.plugin.PluginBootstrap
+api-version: '1.20'
+authors: [nootnoot]
+description:
+load: POSTWORLD
+website: https://avalondev.org
